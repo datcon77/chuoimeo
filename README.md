@@ -1,0 +1,2 @@
+# chuoimeo
+chuoimeo bot discord
